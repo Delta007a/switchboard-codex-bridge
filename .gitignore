@@ -1,0 +1,23 @@
+# Distribution sources only. Never stage a user's profiles or local data.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/PROMPT.txt
+!/SHA256SUMS.txt
+!/ROOM.md
+!/WORKSPACE.md
+!/START.txt
+!/START-ROOM.ps1
+!/settings.py
+!/memory.py
+!/deploy.py
+!/brief.py
+!/bind.py
+!/inbox.py
+!/owner.py
+!/room.py
+!/test_bridge.py
+!/test_deploy.py
+!/test_status.py
+!/verify.py
